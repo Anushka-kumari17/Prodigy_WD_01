@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Aether Agency</title>
+  <meta name="description" content="Learn about Aether Agency, our design values, creative process, and the team engineering future interfaces.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Fixed Navigation Menu -->
+  <header>
+    <a href="index.html" class="logo">
+      <span class="logo-dot"></span> Aether
+    </a>
+
+    <nav class="nav-menu">
+      <ul class="nav-list">
+        <div class="nav-hover-backdrop"></div>
+        <li class="nav-item">
+          <a href="index.html" class="nav-link">Home</a>
+        </li>
+        <li class="nav-item">
+          <a href="services.html" class="nav-link">Services</a>
+        </li>
+        <li class="nav-item">
+          <a href="about.html" class="nav-link">About</a>
+        </li>
+        <li class="nav-item">
+          <a href="contact.html" class="nav-link">Contact</a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <!-- Theme Toggle Switch -->
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Light/Dark Theme">
+        <!-- Moon Icon -->
+        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+        <!-- Sun Icon -->
+        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+      </button>
+
+      <button class="btn-cta" onclick="window.location.href='contact.html'">Get Started</button>
+      <button class="hamburger" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content Showcase -->
+  <main>
+    <section class="page-header">
+      <span class="badge">The Creative Mindset</span>
+      <h1>Our Narrative</h1>
+      <p>A collective of interface designers, front-end engineers, and digital artists pushing boundaries.</p>
+    </section>
+
+    <!-- Core Philosophy Section -->
+    <section>
+      <div class="features-grid">
+        <div class="card">
+          <div class="card-icon">🔭</div>
+          <h3>Our Vision</h3>
+          <p>
+            We believe that websites should not just be passive documents. They are active spaces. Through deliberate layout choices and high-fidelity transitions, we bridge the gap between static content and emotional experience.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-icon">⚙️</div>
+          <h3>Engineering Philosophy</h3>
+          <p>
+            Clean code translates to client value. We maintain lightweight builds, prioritizing pure JavaScript DOM manipulation and standard CSS parameters over large, heavy client-side rendering engines.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team / Testimonials Section to enable scroll depth -->
+    <section>
+      <h2 class="grid-title">What Clients Say</h2>
+      <div class="features-grid">
+        <div class="card">
+          <p style="font-style: italic; font-size: 1.05rem; margin-bottom: 24px; color: var(--text-primary);">
+            "Aether completely revamped our client portal. The interactive navigation makes exploring our dashboards feel seamless, and our page load speeds dropped by over 60%!"
+          </p>
+          <div style="display: flex; align-items: center; gap: 12px;">
+            <div style="width: 40px; height: 40px; border-radius: 50%; background: var(--accent-gradient); display:flex; align-items:center; justify-content:center; font-weight:700;">H</div>
+            <div>
+              <h4 style="margin: 0; font-size: 0.95rem;">Helena Vance</h4>
+              <p style="margin: 0; font-size: 0.8rem; color: var(--text-muted);">CTO, Solas Energy</p>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <p style="font-style: italic; font-size: 1.05rem; margin-bottom: 24px; color: var(--text-primary);">
+            "The level of detail is amazing. The scroll transformations on the navigation system are extremely smooth, looking just as good on our mobile devices as on high-res desktop monitors."
+          </p>
+          <div style="display: flex; align-items: center; gap: 12px;">
+            <div style="width: 40px; height: 40px; border-radius: 50%; background: var(--accent-gradient); display:flex; align-items:center; justify-content:center; font-weight:700;">M</div>
+            <div>
+              <h4 style="margin: 0; font-size: 0.95rem;">Marcus Gray</h4>
+              <p style="margin: 0; font-size: 0.8rem; color: var(--text-muted);">Creative Director, Neon Media</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-links">
+        <a href="index.html" class="footer-link">Home</a>
+        <a href="services.html" class="footer-link">Services</a>
+        <a href="about.html" class="footer-link">About</a>
+        <a href="contact.html" class="footer-link">Contact</a>
+      </div>
+      <p class="copyright">&copy; 2026 Aether Agency. All rights reserved. Created with absolute visual excellence.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aether Agency | Premium Web Experiences</title>
+  <meta name="description" content="Aether is a next-generation creative agency crafting elite digital products and high-performance user interfaces.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Fixed Navigation Menu -->
+  <header>
+    <a href="index.html" class="logo">
+      <span class="logo-dot"></span> Aether
+    </a>
+
+    <nav class="nav-menu">
+      <ul class="nav-list">
+        <!-- The sliding hover capsule backplate -->
+        <div class="nav-hover-backdrop"></div>
+        
+        <li class="nav-item">
+          <a href="index.html" class="nav-link">Home</a>
+        </li>
+        <li class="nav-item">
+          <a href="services.html" class="nav-link">Services</a>
+        </li>
+        <li class="nav-item">
+          <a href="about.html" class="nav-link">About</a>
+        </li>
+        <li class="nav-item">
+          <a href="contact.html" class="nav-link">Contact</a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <!-- Theme Toggle Switch -->
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Light/Dark Theme">
+        <!-- Moon Icon -->
+        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+        <!-- Sun Icon -->
+        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+      </button>
+
+      <button class="btn-cta" onclick="window.location.href='contact.html'">Get Started</button>
+      
+      <!-- Hamburger menu for mobile viewport -->
+      <button class="hamburger" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content Showcase -->
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <span class="badge">Next Generation UI</span>
+      <h1 class="hero-title">Crafting Digital Interfaces That Inspire</h1>
+      <p class="hero-description">
+        We build premium, highly-interactive web experiences utilizing core styling techniques, modern layouts, and fluid transitions.
+      </p>
+      <div class="hero-buttons">
+        <button class="btn-primary" onclick="window.location.href='services.html'">Explore Services</button>
+        <button class="btn-secondary" onclick="window.location.href='about.html'">Meet the Team</button>
+      </div>
+    </section>
+
+    <!-- Features Section to enable scrolling and demonstrate scroll changes -->
+    <section>
+      <h2 class="grid-title">Our Capabilities</h2>
+      <div class="features-grid">
+        <div class="card">
+          <div class="card-icon">✦</div>
+          <h3>Fluid Interactions</h3>
+          <p>
+            Experience lightning-fast animations, scroll-triggered visual state morphs, and interactive sliding backdrops that feel tactile and responsive.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-icon">⚡</div>
+          <h3>Performance First</h3>
+          <p>
+            Zero bloated frameworks. Engineered with optimized vanilla CSS transitions and native hardware-accelerated layouts for elite loading speed.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-icon">✿</div>
+          <h3>Responsive Layouts</h3>
+          <p>
+            Perfect scaling across every single breakpoint. The menu morphs dynamically from a top floating bar to a full-screen mobile navigation tray.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-links">
+        <a href="index.html" class="footer-link">Home</a>
+        <a href="services.html" class="footer-link">Services</a>
+        <a href="about.html" class="footer-link">About</a>
+        <a href="contact.html" class="footer-link">Contact</a>
+      </div>
+      <p class="copyright">&copy; 2026 Aether Agency. All rights reserved. Created with absolute visual excellence.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
